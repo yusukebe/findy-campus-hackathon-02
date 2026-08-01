@@ -1,0 +1,41 @@
+package-lock.json
+  s_1c2e56f81d4f9f::t_54c656ba5bcc51 1-4969
+public/.assetsignore
+  s_1c2e56f81d4f9f::t_717042dee0cebe 1
+src/agents/counter.ts
+  s_1c2e56f81d4f9f::t_f6eba7336ce363 1-21
+src/client/app.tsx
+  s_1c2e56f81d4f9f::t_7a0254704250a4 1-12
+src/client/counter.tsx
+  s_1c2e56f81d4f9f::t_1c4facdb53c7aa 1-20
+src/client/index.tsx
+  s_1c2e56f81d4f9f::t_b8f80e62a83e7b 1-7
+src/index.tsx
+  s_1c2e56f81d4f9f::t_7c96f3238c2ccf 1-30
+src/style.css
+  s_1c2e56f81d4f9f::t_a1b30cdafc9ae2 1-3
+tsconfig.json
+  s_1c2e56f81d4f9f::t_0decf8ac861dd7 1-14
+vite.config.ts
+  s_1c2e56f81d4f9f::t_685afe9662973f 1-21
+worker-configuration.d.ts
+  s_1c2e56f81d4f9f::t_9d60d77b50bd54 1-14594
+wrangler.jsonc
+  s_1c2e56f81d4f9f::t_c14ec32ab784fd 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "fa42c321d4a4b3b1cb5108429eb9fd81fdddfd68",
+  "prompts": {},
+  "sessions": {
+    "s_1c2e56f81d4f9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5524246a-bf3e-4901-b75e-209bccb6b281",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Yusuke Wada <yusuke@kamawada.com>"
+    }
+  }
+}
