@@ -1,0 +1,21 @@
+README.md
+  s_1c2e56f81d4f9f::t_77f3142367bb10 8-9,18-23
+skills/findy-hackathon/SKILL.md
+  s_1c2e56f81d4f9f::t_980f1b26f49374 62-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "9145f1d3cafea86221b4f0934d5c7425034cb22c",
+  "prompts": {},
+  "sessions": {
+    "s_1c2e56f81d4f9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5524246a-bf3e-4901-b75e-209bccb6b281",
+        "model": "unknown"
+      },
+      "human_author": "Yusuke Wada <yusuke@kamawada.com>"
+    }
+  }
+}
